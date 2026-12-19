@@ -68,5 +68,3 @@ def _is_chinese(text: str) -> bool:
 
 def batch_translate(texts: list[str], delay: float = 0.0) -> list[str]:
     return [translate_to_chinese(text) for text in texts]
-        print(f"翻译: {translated}")
-        print("-" * 50)
