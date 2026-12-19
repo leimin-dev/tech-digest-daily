@@ -99,7 +99,7 @@ class AISummarizer:
         hot_threshold = self._calculate_hot_threshold(results)
 
         # 完整 Prompt
-        prompt = f"""你是一位资深的技术资讯编辑，擅长分析技术趋势并为读者提供有价值的推荐。
+        prompt = f"""你是一位资深中文科技编辑。请严格用自然流畅的简体中文输出，不要逐词直译，不要大段保留英文原文。项目名、技术栈、专有名词可保留英文。
 
 {user_section}
 
@@ -141,6 +141,8 @@ class AISummarizer:
 - **url**: 原始 URL
 - **reason**: 推荐理由（说明为什么值得关注，如果是热门内容要强调其火爆程度）
 - **highlight**: 特殊标签（可选，如 "🔥 爆款"、"📈 飙升"、"💎 宝藏"、"🚀 必看"、"🎯 为你推荐" 等）
+
+推荐理由和总结必须用中文表达，像科技编辑写的导语，不要机翻腔。
 
 ### 输出格式
 
