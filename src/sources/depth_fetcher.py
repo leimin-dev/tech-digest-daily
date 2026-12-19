@@ -134,8 +134,6 @@ class DepthFetcher:
             summary_cn = translate_to_chinese(summary)
             return summary_cn
 
-            return summary
-
         except Exception:
             return None
 
