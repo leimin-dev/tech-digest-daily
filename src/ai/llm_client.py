@@ -13,20 +13,13 @@ import os
 class LLMClient:
     """LLM API 客户端 - 支持多模型重试"""
 
-    DEFAULT_API_URL = "https://x666.me/v1/chat/completions"
+    DEFAULT_API_URL = "https://api.deepseek.com/v1/chat/completions"
 
-    # 模型优先级列表（按顺序尝试）
-    MODEL_PRIORITY = [
-        "claude-opus-4-5-thinking",
-        "gpt-5.2",
-        "gemini-3-pro-high",
-        "gemini-3-flash-preview",
-        "gemini-2.5-pro-1m",
-    ]
+    MODEL_PRIORITY = ["deepseek-chat",]
 
     # 重试配置
-    MAX_RETRIES = 30
-    RETRY_DELAY = 30  # 秒
+    MAX_RETRIES = 3
+    RETRY_DELAY = 5  # 秒
 
     def __init__(
         self,
