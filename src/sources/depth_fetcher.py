@@ -6,6 +6,7 @@
 import requests
 from typing import Optional
 from concurrent.futures import ThreadPoolExecutor, as_completed
+from translator import translate_to_chinese
 import base64
 import re
 import os
@@ -128,6 +129,10 @@ class DepthFetcher:
             # 如果太短就不返回
             if len(summary) < 50:
                 return None
+            
+            # 翻译成中文
+            summary_cn = translate_to_chinese(summary)
+            return summary_cn
 
             return summary
 
