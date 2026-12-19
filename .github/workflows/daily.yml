@@ -1,9 +1,9 @@
 name: Tech Digest Daily
 
 on:
-  # 每天 UTC 22:37 运行 = 北京时间 6:37（避开整点减少延迟）
+  # 每天 UTC  01:41 运行 = 北京时间 9:41（避开整点减少延迟）
   schedule:
-    - cron: '37 22 * * *'
+    - cron: '41 1 * * *'
 
   # 手动触发（用于测试）
   workflow_dispatch:
