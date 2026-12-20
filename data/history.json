@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-12-20T07:04:42.641898",
+  "last_updated": "2026-12-20T14:14:34.727361",
   "sent_items": {
     "374b50168ff5f402": {
       "date": "2026-11-20",
@@ -4646,6 +4646,156 @@
       "date": "2026-12-20",
       "title": "HKUDS / Vibe-Trading",
       "source": "github"
+    },
+    "e639f4ce20087567": {
+      "date": "2026-12-20",
+      "title": "Block Anthropic traffic from your websites",
+      "source": "hackernews"
+    },
+    "4fd976b79b8f52bf": {
+      "date": "2026-12-20",
+      "title": "TypeScript's new Content Mapper API is a big deal",
+      "source": "hackernews"
+    },
+    "3a8550e1438ad84c": {
+      "date": "2026-12-20",
+      "title": "Cloudflare blocks users who try to avoid being fingerprinted",
+      "source": "hackernews"
+    },
+    "27b5cf388686d75a": {
+      "date": "2026-12-20",
+      "title": "We Still Need to Memorise",
+      "source": "hackernews"
+    },
+    "c57455c080477954": {
+      "date": "2026-12-20",
+      "title": "Show HN: Supergif – Rethinking GIF compression 38 years later",
+      "source": "hackernews"
+    },
+    "179d1a9e509c37d2": {
+      "date": "2026-12-20",
+      "title": "Show HN: Tiny Camera with Lidar and SLAM for drones and robots",
+      "source": "hackernews"
+    },
+    "be548c6e29f206c6": {
+      "date": "2026-12-20",
+      "title": "40C3 – Schedule Calendar",
+      "source": "hackernews"
+    },
+    "608a79e6a31064b8": {
+      "date": "2026-12-20",
+      "title": "Great Stalacpipe Organ",
+      "source": "hackernews"
+    },
+    "28b998e670c4ea53": {
+      "date": "2026-12-20",
+      "title": "Rome: Rise and Fall – A new C64 strategy game",
+      "source": "hackernews"
+    },
+    "9f4f0d4d91065b4a": {
+      "date": "2026-12-20",
+      "title": "Flipping 450 pixels with 9 solenoids and precision timing [video]",
+      "source": "hackernews"
+    },
+    "20f1ee92e750a1ea": {
+      "date": "2026-12-20",
+      "title": "Rocky",
+      "source": "producthunt"
+    },
+    "5e62321449eb55dd": {
+      "date": "2026-12-20",
+      "title": "Aureum",
+      "source": "producthunt"
+    },
+    "5f1dbe7c0e181861": {
+      "date": "2026-12-20",
+      "title": "Upwind",
+      "source": "producthunt"
+    },
+    "50c715ff8bd49406": {
+      "date": "2026-12-20",
+      "title": "Hue",
+      "source": "producthunt"
+    },
+    "14e2088a5343323e": {
+      "date": "2026-12-20",
+      "title": "FolderKlick",
+      "source": "producthunt"
+    },
+    "ffc40ec1f2def561": {
+      "date": "2026-12-20",
+      "title": "Tarry",
+      "source": "producthunt"
+    },
+    "38d70ca3fc7671c7": {
+      "date": "2026-12-20",
+      "title": "Helmo",
+      "source": "producthunt"
+    },
+    "4c813df2ac4789db": {
+      "date": "2026-12-20",
+      "title": "Circul",
+      "source": "producthunt"
+    },
+    "dc6cbbda1a8ce8ca": {
+      "date": "2026-12-20",
+      "title": "ag-ui-protocol / ag-ui",
+      "source": "github"
+    },
+    "7d0e9c89c3e6f05b": {
+      "date": "2026-12-20",
+      "title": "1jehuang / jcode",
+      "source": "github"
+    },
+    "c71876af6df935a3": {
+      "date": "2026-12-20",
+      "title": "google-research / harness2",
+      "source": "github"
+    },
+    "fed9e93b0bd2dda1": {
+      "date": "2026-12-20",
+      "title": "SnailSploit / Claude-Red",
+      "source": "github"
+    },
+    "ec9e66be4f03db4b": {
+      "date": "2026-12-20",
+      "title": "openhackai / OpenHack",
+      "source": "github"
+    },
+    "7e618b493908e3cf": {
+      "date": "2026-12-20",
+      "title": "ZigZagBoi1 / V14.00-v14.23-Research",
+      "source": "github"
+    },
+    "9660013ea25c5cd2": {
+      "date": "2026-12-20",
+      "title": "debpalash / VoiceStudio",
+      "source": "github"
+    },
+    "774cccffd2aca73d": {
+      "date": "2026-12-20",
+      "title": "I Built An Immutable Hashmap That Outperforms Python 3.15 Native Frozendict",
+      "source": "devto"
+    },
+    "9eb15c3afcd3b1e8": {
+      "date": "2026-12-20",
+      "title": "Welcome to Our New Necoz Secret Home!! 🏠🐈🎉",
+      "source": "devto"
+    },
+    "1de83728bb9caae0": {
+      "date": "2026-12-20",
+      "title": "Why 90% of Side Projects Die in localhost:3000 (And How to Actually Ship)",
+      "source": "devto"
+    },
+    "645afd2d59e018f4": {
+      "date": "2026-12-20",
+      "title": "5 tools that helped me stop reaching for my phone between builds",
+      "source": "devto"
+    },
+    "3b6d85ae9067b6bc": {
+      "date": "2026-12-20",
+      "title": "Reddit experts please help me!",
+      "source": "devto"
     }
   }
 }
