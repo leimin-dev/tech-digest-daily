@@ -1,462 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-20T14:14:34.727361",
+  "last_updated": "2026-12-23T06:18:36.731392",
   "sent_items": {
-    "374b50168ff5f402": {
-      "date": "2026-11-20",
-      "title": "Verse Engine by Ctruh",
-      "source": "producthunt"
-    },
-    "a99f43e88722bf43": {
-      "date": "2026-11-20",
-      "title": "The Calm Creator Mastermind",
-      "source": "producthunt"
-    },
-    "ac1d64fad45c2e05": {
-      "date": "2026-11-20",
-      "title": "Tabstack by Mozilla",
-      "source": "producthunt"
-    },
-    "5481a2fdc18c2482": {
-      "date": "2026-11-20",
-      "title": "Spellar for Chrome",
-      "source": "producthunt"
-    },
-    "a9dde54627c3db20": {
-      "date": "2026-11-20",
-      "title": "Play That Back",
-      "source": "producthunt"
-    },
-    "7cb4ba1124775d0f": {
-      "date": "2026-11-20",
-      "title": "Tecla",
-      "source": "producthunt"
-    },
-    "b8606528654d2e91": {
-      "date": "2026-11-20",
-      "title": "Source",
-      "source": "producthunt"
-    },
-    "e2674157332c28a0": {
-      "date": "2026-11-20",
-      "title": "Fieldwork Code",
-      "source": "producthunt"
-    },
-    "24e3e4aa5a875ba1": {
-      "date": "2026-11-20",
-      "title": "Anthropic’s Nasdaq debut",
-      "source": "hackernews"
-    },
-    "8f2b991230dcf115": {
-      "date": "2026-11-20",
-      "title": "Garage Door Spam",
-      "source": "hackernews"
-    },
-    "524093c34a9e096b": {
-      "date": "2026-11-20",
-      "title": "Pancreatic cancer halted by virus injection in three patients",
-      "source": "hackernews"
-    },
-    "152a51b24f6c7410": {
-      "date": "2026-11-20",
-      "title": "Claude solves two open problems in the physics of black holes",
-      "source": "hackernews"
-    },
-    "70029e04d8891f01": {
-      "date": "2026-11-20",
-      "title": "The 98% Slot Machine: How Paid Advertising Became an Extraction Tax",
-      "source": "hackernews"
-    },
-    "1f36af518cf4217c": {
-      "date": "2026-11-20",
-      "title": "Gemini 4 Neon is the new #1 on the Models Engineering Index",
-      "source": "hackernews"
-    },
-    "954f2ca4d6deaa68": {
-      "date": "2026-11-20",
-      "title": "How to CAD Almost Anything",
-      "source": "hackernews"
-    },
-    "083c1eec1622d08c": {
-      "date": "2026-11-20",
-      "title": "OpenSSL: Buffer overflow in EVP_EncodeBlock() (CVE-2026-121481, CVSS 9.8)",
-      "source": "hackernews"
-    },
-    "7cc9e87987cf510e": {
-      "date": "2026-11-20",
-      "title": "Vint Cerf on why TCP/IP was never patented",
-      "source": "hackernews"
-    },
-    "f4335a3ee3f148c7": {
-      "date": "2026-11-20",
-      "title": "Postgres 19 is out, and it's available on Neon and Databricks Lakebase",
-      "source": "hackernews"
-    },
-    "8e67c9bb2ab1aa7d": {
-      "date": "2026-11-20",
-      "title": "Stratagems #36: They Finished Their Coffee. The AI Still Has No Answer.",
-      "source": "devto"
-    },
-    "14ae7f68c504073b": {
-      "date": "2026-11-20",
-      "title": "My First GitHub Issue & My First Forem (DEV.to) Issue 🚀",
-      "source": "devto"
-    },
-    "670ec7b809ca039a": {
-      "date": "2026-11-20",
-      "title": "What team-wide AI adoption actually takes",
-      "source": "devto"
-    },
-    "002c28aac8013066": {
-      "date": "2026-11-20",
-      "title": "Adopt Pre-Existing Docker Containers with Zero Downtime: Reverse-Engineering docker-compose.yml in G",
-      "source": "devto"
-    },
-    "29d573115f479a39": {
-      "date": "2026-11-20",
-      "title": "Maintaining open source projects up to date with Renovate and Antigravity",
-      "source": "devto"
-    },
-    "9d0c5626f7a6d402": {
-      "date": "2026-11-20",
-      "title": "Stop Paying LLM Prices for an if Statement: A Field Guide to Decision Models in Late 2026",
-      "source": "devto"
-    },
-    "6f27ebb19aa8052a": {
-      "date": "2026-11-20",
-      "title": "Can a plain table hijack an AI agent?",
-      "source": "devto"
-    },
-    "c5b07f6e3bd64d27": {
-      "date": "2026-11-20",
-      "title": "Day 87: A Redirected Module and a Renamed Publisher",
-      "source": "devto"
-    },
-    "83ea1adff6677833": {
-      "date": "2026-11-20",
-      "title": "Stop Wrapping Everything in Promise.all: How Unbounded Concurrency Crashes APIs",
-      "source": "devto"
-    },
-    "0395980146e723f3": {
-      "date": "2026-11-20",
-      "title": "Thinking On or Off? Gemma 4 E4B on an 8 GB RTX 3050",
-      "source": "devto"
-    },
-    "49a1c7e387a4e695": {
-      "date": "2026-11-20",
-      "title": "firecrawl / firecrawl",
-      "source": "github"
-    },
-    "604139543fc779f6": {
-      "date": "2026-11-20",
-      "title": "nginx / nginx",
-      "source": "github"
-    },
-    "f0faec98f86e4fde": {
-      "date": "2026-11-20",
-      "title": "cathrynlavery / diagram-design",
-      "source": "github"
-    },
-    "18fa349bfeb048c0": {
-      "date": "2026-11-20",
-      "title": "mjmirza / app-store-compliance",
-      "source": "github"
-    },
-    "aae07142a68b2769": {
-      "date": "2026-11-20",
-      "title": "Tracer-Cloud / opensre",
-      "source": "github"
-    },
-    "4815469146dd988a": {
-      "date": "2026-11-20",
-      "title": "toeverything / AFFiNE",
-      "source": "github"
-    },
-    "444504f4778cdf59": {
-      "date": "2026-11-20",
-      "title": "XiaoYouChR / Ghost-Downloader-3",
-      "source": "github"
-    },
-    "9d1da816f0581805": {
-      "date": "2026-11-21",
-      "title": "Levent Alpöge claims proof of the Generalized Riemann Hypothesis [pdf]",
-      "source": "hackernews"
-    },
-    "33f1c89959a2e456": {
-      "date": "2026-11-21",
-      "title": "Hurried Announcement: Alessandro Masullo GRH",
-      "source": "hackernews"
-    },
-    "46f23bce9e4ea947": {
-      "date": "2026-11-21",
-      "title": "Inkling 2 Mini",
-      "source": "hackernews"
-    },
-    "5baa5d8333d6108e": {
-      "date": "2026-11-21",
-      "title": "Unforced Navier-Stokes Singularity and the Generalized Riemann Hypothesis",
-      "source": "hackernews"
-    },
-    "0270b6d9d4beb27d": {
-      "date": "2026-11-21",
-      "title": "Language Models Can Rewrite Their Own Weights",
-      "source": "hackernews"
-    },
-    "849c3e9c8182812f": {
-      "date": "2026-11-21",
-      "title": "We promoted developers into architects without informing them",
-      "source": "hackernews"
-    },
-    "9c04e30a597c0b48": {
-      "date": "2026-11-21",
-      "title": "NINLIVE: The Nine Inch Nails live archive",
-      "source": "hackernews"
-    },
-    "b063372052df2bae": {
-      "date": "2026-11-21",
-      "title": "DreamCoder: Coding harness and IDE from the author of Mastering Emacs",
-      "source": "hackernews"
-    },
-    "238a00311bf13b34": {
-      "date": "2026-11-21",
-      "title": "And yet, it moves",
-      "source": "hackernews"
-    },
-    "4a66352c04d4b5a1": {
-      "date": "2026-11-21",
-      "title": "Valkey kills the skiplist, cuts sorted set overhead by up to 43%",
-      "source": "hackernews"
-    },
-    "56e261894de6f266": {
-      "date": "2026-11-21",
-      "title": "Same Moon",
-      "source": "producthunt"
-    },
-    "1d6c2ea301ae951e": {
-      "date": "2026-11-21",
-      "title": "InteraOne",
-      "source": "producthunt"
-    },
-    "34007bf145064eb7": {
-      "date": "2026-11-21",
-      "title": "Groundwork",
-      "source": "producthunt"
-    },
-    "a3282bc6cfe8602c": {
-      "date": "2026-11-21",
-      "title": "tripps",
-      "source": "producthunt"
-    },
-    "8c5a0fd61f16819c": {
-      "date": "2026-11-21",
-      "title": "pickfit",
-      "source": "producthunt"
-    },
-    "1fd2bbd59a178f5c": {
-      "date": "2026-11-21",
-      "title": "DWaste",
-      "source": "producthunt"
-    },
-    "681e7c17d880e575": {
-      "date": "2026-11-21",
-      "title": "Mailpipe",
-      "source": "producthunt"
-    },
-    "00df97e63507bad8": {
-      "date": "2026-11-21",
-      "title": "NetSieve",
-      "source": "producthunt"
-    },
-    "e44d10d2afb5a7bb": {
-      "date": "2026-11-21",
-      "title": "Tell us your story, and we might read it on the CodeNewbie Podcast 🎙️",
-      "source": "devto"
-    },
-    "643b4daa04a3f6db": {
-      "date": "2026-11-21",
-      "title": "I can't believe the podcast I learned to code with is back!",
-      "source": "devto"
-    },
-    "aa712570634f2655": {
-      "date": "2026-11-21",
-      "title": "Dev Opportunity Radar #26: $85K Claude Corps Fellowship, a16z FDE Fellowship, and Reddit's $35K Game",
-      "source": "devto"
-    },
-    "9d739483744e944c": {
-      "date": "2026-11-21",
-      "title": "Agentic engineering a smart home energy system with Antigravity and Gemini 4",
-      "source": "devto"
-    },
-    "dd54a43c84931db4": {
-      "date": "2026-11-21",
-      "title": "Cozy Bytes 🍺 | Rust::Who Owns the Cat? 🐈🦀",
-      "source": "devto"
-    },
-    "9cff159d7e57a4f0": {
-      "date": "2026-11-21",
-      "title": "Everybody Has an AI Apocalypse Story. Almost Nobody Reads the Fine Print.",
-      "source": "devto"
-    },
-    "88afc8581611d138": {
-      "date": "2026-11-21",
-      "title": "Your Error Survived the Wrapper. Did Its Code Survive the Trace?",
-      "source": "devto"
-    },
-    "0fdf3d3e35b610ff": {
-      "date": "2026-11-21",
-      "title": "Zombie Sweep on Google Cloud: A Daily Waste Report on AlloyDB Express, With a Database Bill You Can ",
-      "source": "devto"
-    },
-    "5648252a2eb384eb": {
-      "date": "2026-11-21",
-      "title": "Marking a container unhealthy didn't stop it from taking traffic",
-      "source": "devto"
-    },
-    "0671ec0c303915df": {
-      "date": "2026-11-21",
-      "title": "Day 88: A Marker in the File and a Disputed Status Code",
-      "source": "devto"
-    },
-    "2df9c52b7c22e96a": {
-      "date": "2026-11-22",
-      "title": "Lean verification of the Riemann Hypothesis",
-      "source": "hackernews"
-    },
-    "22947b19473be0ba": {
-      "date": "2026-11-22",
-      "title": "Pill to treat pancreatic cancer hailed as 'biggest breakthrough in decades'",
-      "source": "hackernews"
-    },
-    "13b40b11332332ff": {
-      "date": "2026-11-22",
-      "title": "Detonating a pile of lead azide",
-      "source": "hackernews"
-    },
-    "e096d5532956818d": {
-      "date": "2026-11-22",
-      "title": "My monitor was cutting my download speed by 75%",
-      "source": "hackernews"
-    },
-    "d4e6dd6b21d36d03": {
-      "date": "2026-11-22",
-      "title": "Inkling-2-Mini in 5.4 GB Memory",
-      "source": "hackernews"
-    },
-    "096fc0d5fb4f86c0": {
-      "date": "2026-11-22",
-      "title": "Getting the mind to steer the body to steer you",
-      "source": "hackernews"
-    },
-    "b484e42c41cdead2": {
-      "date": "2026-11-22",
-      "title": "Upload2Shell (CVE-2026-125396)",
-      "source": "hackernews"
-    },
-    "7f062c485c75764b": {
-      "date": "2026-11-22",
-      "title": "PcapAnalyzer – self-hosted pcap analyzer with 27 problem detectors",
-      "source": "hackernews"
-    },
-    "bd6d6f827e75f1a1": {
-      "date": "2026-11-22",
-      "title": "Sandwich Simulator",
-      "source": "hackernews"
-    },
-    "58f85c036062fdeb": {
-      "date": "2026-11-22",
-      "title": "Leonida – PC Recompilation of the Xbox Version of GTA 6",
-      "source": "hackernews"
-    },
-    "fe385fdbdf46b452": {
-      "date": "2026-11-22",
-      "title": "WaitFeed",
-      "source": "producthunt"
-    },
-    "487f252ec9758bc1": {
-      "date": "2026-11-22",
-      "title": "Stitch Loop",
-      "source": "producthunt"
-    },
-    "a42c96d86f190156": {
-      "date": "2026-11-22",
-      "title": "Publicit",
-      "source": "producthunt"
-    },
-    "41b94431dca62e07": {
-      "date": "2026-11-22",
-      "title": "Shipyard",
-      "source": "producthunt"
-    },
-    "fd09c3129c621a01": {
-      "date": "2026-11-22",
-      "title": "Doddle",
-      "source": "producthunt"
-    },
-    "230e71fbd9c1b915": {
-      "date": "2026-11-22",
-      "title": "gitroots",
-      "source": "producthunt"
-    },
-    "e7bce4a7c8f88cea": {
-      "date": "2026-11-22",
-      "title": "Hollr",
-      "source": "producthunt"
-    },
-    "9aaa0345b7cdbce2": {
-      "date": "2026-11-22",
-      "title": "AlterContacts",
-      "source": "producthunt"
-    },
-    "7b12d98e55a7a06c": {
-      "date": "2026-11-22",
-      "title": "The Chairs Are Back. The Coffee Is On. ☕",
-      "source": "devto"
-    },
-    "cd87776884a68b1e": {
-      "date": "2026-11-22",
-      "title": "🐱 The Function Factory of Necoz! ⚙️ | Learning Python Functions 🚀",
-      "source": "devto"
-    },
-    "dfc912efcddd3144": {
-      "date": "2026-11-22",
-      "title": "Monuments of India, Part 3: Sixteen Statues Sculpted from Photographs, a Rebuilt Mysore Palace and M",
-      "source": "devto"
-    },
-    "f0f948d8f6d5970e": {
-      "date": "2026-11-22",
-      "title": "Day 89: A Dead Service and a Private Container That Serves",
-      "source": "devto"
-    },
-    "3a4df75006d55f58": {
-      "date": "2026-11-22",
-      "title": "Dead Keys: I Brought Back the Typing Games. Kiro Did the Heavy Lifting.",
-      "source": "devto"
-    },
-    "f0ceeae6c50df059": {
-      "date": "2026-11-22",
-      "title": "Test the npm Package, Not Just the Monorepo",
-      "source": "devto"
-    },
-    "5e9604e6c646fdd9": {
-      "date": "2026-11-22",
-      "title": "A VS Code extension to turn ANY free chatbot website into an AI agent (kind of)",
-      "source": "devto"
-    },
-    "30d044a98996694e": {
-      "date": "2026-11-22",
-      "title": "What survived when I moved a small Compose app into Swarm mode",
-      "source": "devto"
-    },
-    "de54ce2ad267532f": {
-      "date": "2026-11-22",
-      "title": "AfterBurn Timer🔥 - SmartSpectra SDK Project",
-      "source": "devto"
-    },
-    "2b83c56e190099ee": {
-      "date": "2026-11-22",
-      "title": "I built an app so I stop crashing out at work",
-      "source": "devto"
-    },
     "22ec5246ece46e2f": {
       "date": "2026-11-23",
       "title": "The Birds of GTA 6: A Field Guide to Vice City and Leonida's Wildlife",
@@ -4796,6 +4341,181 @@
       "date": "2026-12-20",
       "title": "Reddit experts please help me!",
       "source": "devto"
+    },
+    "86df9b6a6238a855": {
+      "date": "2026-12-23",
+      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "source": "hackernews"
+    },
+    "d496457a1f6f2b03": {
+      "date": "2026-12-23",
+      "title": "Starship Caught",
+      "source": "hackernews"
+    },
+    "eefe4e935fbf18af": {
+      "date": "2026-12-23",
+      "title": "Clint Eastwood has died",
+      "source": "hackernews"
+    },
+    "e5a0c589ab77176c": {
+      "date": "2026-12-23",
+      "title": "OpenRouter Introduces \"Verified ZDR\"",
+      "source": "hackernews"
+    },
+    "6a33f5c27b7ec2a0": {
+      "date": "2026-12-23",
+      "title": "New York governor vetoes threat to the open web",
+      "source": "hackernews"
+    },
+    "4c3e3fc3920589ef": {
+      "date": "2026-12-23",
+      "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
+      "source": "hackernews"
+    },
+    "123572befe669681": {
+      "date": "2026-12-23",
+      "title": "The bitter lesson is still upon us",
+      "source": "hackernews"
+    },
+    "d6876f22ce70ce11": {
+      "date": "2026-12-23",
+      "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
+      "source": "hackernews"
+    },
+    "8acf0ee8231b97b0": {
+      "date": "2026-12-23",
+      "title": "We're probably looking at the end of running \"stable versions\"",
+      "source": "hackernews"
+    },
+    "129e37821152e8b5": {
+      "date": "2026-12-23",
+      "title": "Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling",
+      "source": "hackernews"
+    },
+    "1b630a4528e975fa": {
+      "date": "2026-12-23",
+      "title": "Claude Opus 5.6",
+      "source": "producthunt"
+    },
+    "5e7003c5e5848be6": {
+      "date": "2026-12-23",
+      "title": "LFM3-DFlash2",
+      "source": "producthunt"
+    },
+    "6ba7d52cd0044d40": {
+      "date": "2026-12-23",
+      "title": "GPT-Ada",
+      "source": "producthunt"
+    },
+    "920cea76e4631dfb": {
+      "date": "2026-12-23",
+      "title": "Flowhow",
+      "source": "producthunt"
+    },
+    "3aa811c5e2587179": {
+      "date": "2026-12-23",
+      "title": "Matty",
+      "source": "producthunt"
+    },
+    "2cb23cb9c035922e": {
+      "date": "2026-12-23",
+      "title": "Tidy Pane",
+      "source": "producthunt"
+    },
+    "aec6430cff166928": {
+      "date": "2026-12-23",
+      "title": "String",
+      "source": "producthunt"
+    },
+    "54cd68890f51633f": {
+      "date": "2026-12-23",
+      "title": "What's Your Chinese Zodiac Animal? Join The Third Cup's New Year Postcard Event",
+      "source": "devto"
+    },
+    "3a9034945b497d5d": {
+      "date": "2026-12-23",
+      "title": "DEVengers Weekly #2 | 6 Top 7 Wins, Early Access Pro Org & 200-Star Open Source",
+      "source": "devto"
+    },
+    "71fea683889189a9": {
+      "date": "2026-12-23",
+      "title": "c-bytes - Fail Fast On Allocation Failure",
+      "source": "devto"
+    },
+    "a81395a6bedec8e9": {
+      "date": "2026-12-23",
+      "title": "I gave an AI agent delete rights in my AWS account. It went for prod 6 times.",
+      "source": "devto"
+    },
+    "a523f7f6e6fc7fc0": {
+      "date": "2026-12-23",
+      "title": "ReptClip got a browser extension. No more Ctrl+C & Ctrl+V. 🦎",
+      "source": "devto"
+    },
+    "1d19876e04909302": {
+      "date": "2026-12-23",
+      "title": "Your AI Gift Agent Trusts the Product Page. That's the Vulnerability.",
+      "source": "devto"
+    },
+    "cb7229a9828fb9e8": {
+      "date": "2026-12-23",
+      "title": "Software Forged in Fire",
+      "source": "devto"
+    },
+    "f1ec5b94a955e610": {
+      "date": "2026-12-23",
+      "title": "Why AI Makes Solo Devs Faster but Teams Slower",
+      "source": "devto"
+    },
+    "d2db625ac938dbe0": {
+      "date": "2026-12-23",
+      "title": "Neon Branch per AI Agent Task: 20 Parallel Agents, Measured",
+      "source": "devto"
+    },
+    "31adbd5356153014": {
+      "date": "2026-12-23",
+      "title": "I run four agents from four files. Here is every line of the setup.",
+      "source": "devto"
+    },
+    "1e6d88cc54b73af5": {
+      "date": "2026-12-23",
+      "title": "NVIDIA / NOCA",
+      "source": "github"
+    },
+    "8cb2696cd213759c": {
+      "date": "2026-12-23",
+      "title": "deepseek-ai / 3FS",
+      "source": "github"
+    },
+    "69c7eb76fe0b1fcc": {
+      "date": "2026-12-23",
+      "title": "google / skills",
+      "source": "github"
+    },
+    "2ca86b15449462fc": {
+      "date": "2026-12-23",
+      "title": "NVIDIA / garak",
+      "source": "github"
+    },
+    "9cd514d03f14c102": {
+      "date": "2026-12-23",
+      "title": "alibaba / open-code-review",
+      "source": "github"
+    },
+    "9159bcbcf037e998": {
+      "date": "2026-12-23",
+      "title": "MengTo / Skills",
+      "source": "github"
+    },
+    "d43413dd9d298b24": {
+      "date": "2026-12-23",
+      "title": "twbs / bootstrap",
+      "source": "github"
+    },
+    "ab2a47c969d424c6": {
+      "date": "2026-12-23",
+      "title": "nextlevelbuilder / ui-ux-pro-max-skill",
+      "source": "github"
     }
   }
 }
